@@ -1,6 +1,7 @@
 Welcome to the Farbung wiki!
 
 Story
+
 Introducing the Compact Processor 800 (CP800) - our bold new fully automated rotary drum film processor. Effortless black & white, colour, slide & motion picture film processing at your fingertips - now open source! 
 
 Features
